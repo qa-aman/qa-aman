@@ -12,7 +12,6 @@ I run [Ship with AI](https://amanparmar3.substack.com/), a newsletter where I br
 - Claude Code: custom skills, hooks, and MCP servers for developer productivity
 - PM tooling: scripts that connect Jira, Confluence, and Slack to AI systems
 - Content systems: multi-platform publishing workflows powered by Claude
-- Portfolio: personal site built with Next.js 15, TypeScript, and Zustand
 
 **About Me**
 
