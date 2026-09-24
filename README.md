@@ -1,22 +1,22 @@
-# Hi, I'm Aman 👋
+# Hi, I'm Aman
 
-I'm a Senior PM turning teams from AI-curious to AI-native.
+AI Consultant and founder of **Ship with AI Lab**, helping teams and organisations become AI-native.
 
-Most of my work is hands-on: real workflows, real scripts, and real tooling built on top of AI systems like Claude Code and Gemini. I share what works (and what doesn't) through Ship with AI.
+I build the tooling first, then teach it: Claude Code skills, subagents, MCP servers and multi-agent workflows that people use in their real work. I also teach Claude Code to PMs as an instructor at NextLeap.
 
-I run [Ship with AI](https://amanparmar3.substack.com/), a newsletter where I break down how PMs and builders can use AI tools to move faster, without the hype.
+### Start here
 
-**What I work on**
+| Repo | What it does |
+|---|---|
+| [claude-skills](https://github.com/qa-aman/claude-skills) | 164 Claude Code skills across 19 job roles (PM, QA, engineering, design, sales and more). Install only the ones your team needs. |
+| [meetscribe](https://github.com/qa-aman/meetscribe) | Record, transcribe and pull action items from meetings inside Claude Code. |
+| [claude-code-sessions-registry](https://github.com/qa-aman/claude-code-sessions-registry) | `ccs`, a small CLI to name, list and resume Claude Code sessions across terminals. |
+| [workshop-travel-planner](https://github.com/qa-aman/workshop-travel-planner) | A multi-agent travel planner: an orchestrator, three parallel workers, an independent review step, and real travel APIs through MCP. |
 
-- AI workflows: building automation pipelines for research, writing, and product work
-- Claude Code: custom skills, hooks, and MCP servers for developer productivity
-- PM tooling: scripts that connect Jira, Confluence, and Slack to AI systems
-- Content systems: multi-platform publishing workflows powered by Claude
+### What I write about
 
-**About Me**
+[Ship with AI](https://shipwithailab.substack.com/) is my weekly newsletter on what building with AI looks like in practice: the workflows I use, how they work, and where they break.
 
-- Senior Product Manager working at the intersection of AI and product
-- Building Ship with AI, a newsletter and skill system for AI-native teams
-- Writing about real AI tooling: what I actually use, how it works, and what breaks
-- Experimenting with Claude Code, MCP servers, and agentic workflows daily
-- Antigravity + Claude Code is my dopamine boost these days
+### Find me
+
+[Substack](https://shipwithailab.substack.com/) · [LinkedIn](https://www.linkedin.com/in/amanmparmar)
