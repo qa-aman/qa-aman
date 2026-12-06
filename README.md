@@ -1,8 +1,8 @@
-# Hi, I'm Aman
+# Hi, I am Aman
 
-AI Consultant and founder of **Ship with AI Lab**, helping teams and organisations become AI-native.
+AI instructor and builder, and founder of **Ship with AI Lab**: AI training and forward-deployed engineers for teams, from AI-curious to AI-native.
 
-I build the tooling first, then teach it: Claude Code skills, subagents, MCP servers and multi-agent workflows that people use in their real work. I also teach Claude Code to PMs as an instructor at NextLeap.
+I build the tooling first, then teach it: Claude Code skills, subagents, MCP servers and multi-agent workflows that people use in their real work. When a workflow needs more than training, my engineers build it with the team and hand it over. I also teach Claude Code on a Generative AI bootcamp at NextLeap.
 
 ### Start here
 
@@ -19,4 +19,4 @@ I build the tooling first, then teach it: Claude Code skills, subagents, MCP ser
 
 ### Find me
 
-[Substack](https://shipwithailab.substack.com/) · [LinkedIn](https://www.linkedin.com/in/amanmparmar)
+[Website](https://shipwithai-lab.com/) · [YouTube](https://www.youtube.com/@shipwithai-lab) · [Substack](https://shipwithailab.substack.com/) · [LinkedIn](https://www.linkedin.com/in/amanmparmar) · [X](https://x.com/shipwithailab)
